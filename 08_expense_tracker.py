@@ -1,12 +1,12 @@
 # Track expenses and compare them with a budget.
 
-budget = int(input("Budget Ro Vared Konid : "))
-expenses = int(input("Tedad Expenses Ro Vared Konid : ")) + 1
-expensesCount = range(1, expenses)
+budget = float(input("Budget Ro Vared Konid : "))
+expenses = int(input("Tedad Expenses Ro Vared Konid : ")) 
+expensesCount = range(1, expenses + 1)
 
 expenses_list = []
 for num in expensesCount:
-    expenses_cash = int(input(f"Enter Expenses {num} : "))
+    expenses_cash = float(input(f"Enter Expenses {num} : "))
     expenses_list.append(expenses_cash)
 
 payment_sum = 0
